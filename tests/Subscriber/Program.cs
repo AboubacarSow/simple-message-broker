@@ -42,7 +42,6 @@ static async Task<List<int>> GetMessagesAsync(HttpClient httpClient, int id)
         ackIds.Add(msg.Id);
         Console.ResetColor();
     }
-    ackIds.ForEach(i => Console.Write(i + " "));
     return ackIds;
 }
 
